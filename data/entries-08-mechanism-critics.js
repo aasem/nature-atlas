@@ -225,6 +225,7 @@ window.E.push(
  read:"<i>Economic and Philosophic Manuscripts</i> (1844), ‘Estranged Labour’ (nature as man’s inorganic body); <i>Capital</i> I (1867), ch. 7 (the labour process as metabolism) and ch. 15 §10 (capitalist agriculture robs the soil); Engels, ‘The Part Played by Labour in the Transition from Ape to Man’ (1876)",
  ol:[["Economic and Philosophic Manuscripts of 1844 (Marxists Internet Archive)","https://www.marxists.org/archive/marx/works/1844/manuscripts/preface.htm"],["Engels, The Part Played by Labour (Marxists Internet Archive)","https://www.marxists.org/archive/marx/works/1876/part-played-labour/index.htm"]],
  tr:"Ben Fowkes, <i>Capital</i>, vol. 1 (Penguin, 1976); Rodney Livingstone and Gregor Benton, <i>Early Writings</i> (Penguin, 1975)",
+ ea:["marx-and-engels-on-labour-and-education","Marx and Engels on labour and education"],
  w:"Marx’s scattered remarks on nature, collected by later readers, especially John Bellamy Foster in <i>Marx’s Ecology</i> (2000).",
  nat:"Nature is man’s inorganic body, with which he must remain in continuous interchange if he is not to die. Labour is a process between man and nature, a metabolism (<i>Stoffwechsel</i>) by which humans regulate their exchange of matter with it. Capitalist agriculture disturbs this metabolism, robbing both the worker and the soil.",
  p:"The human is a species-being who produces universally, according to the standards of every species, and also according to the laws of beauty. Estranged labour estranges humans from nature, from their own bodies and from one another.",
